@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="UNCUTSTUDIOX Works — selected projects across branding, visuals, and digital design." />
+    <title>Works — UNCUTSTUDIOX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <script defer src="./assets/js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="UNCUTSTUDIOX home">
+          <span class="brand-mark" aria-hidden="true">UX</span>
+          <span class="brand-text">
+            <span class="brand-name">UNCUTSTUDIOX</span>
+            <span class="brand-tagline">Creative Studio</span>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span class="theme-label"><span class="theme-dot" aria-hidden="true"></span><span data-theme-text>Dark</span></span>
+          </button>
+
+          <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+            <span aria-hidden="true" class="nav-toggle-lines"></span>
+          </button>
+
+          <nav class="site-nav" data-site-nav aria-label="Primary">
+            <a class="nav-link" href="./index.html">Home</a>
+            <a class="nav-link" href="./about.html">About</a>
+            <a class="nav-link is-active" href="./works.html">Works</a>
+            <a class="nav-link" href="./faqs.html">FAQs</a>
+            <a class="nav-link" href="./contact.html">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Selected work</p>
+          <h1 class="h1">Works</h1>
+          <p class="muted maxw">
+            A curated set of projects across design, production, and digital. Click any card for a quick preview.
+          </p>
+
+          <div class="toolbar" aria-label="Work filters">
+            <div class="segmented" role="tablist" aria-label="Categories">
+              <button class="seg-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">
+                All
+              </button>
+              <button class="seg-btn" type="button" data-filter="branding" role="tab" aria-selected="false">
+                Branding
+              </button>
+              <button class="seg-btn" type="button" data-filter="photo" role="tab" aria-selected="false">
+                Photo/Video
+              </button>
+              <button class="seg-btn" type="button" data-filter="digital" role="tab" aria-selected="false">
+                Digital
+              </button>
+            </div>
+
+            <label class="search">
+              <span class="sr-only">Search works</span>
+              <input type="search" placeholder="Search works…" data-search />
+            </label>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="grid" data-works-grid></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted">© <span data-year></span> UNCUTSTUDIOX. All rights reserved.</p>
+        <div class="footer-links">
+          <a class="muted" href="./contact.html">Contact</a>
+          <a class="muted" href="./index.html">Home</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="lightbox" data-lightbox hidden>
+      <button class="lightbox-backdrop" type="button" data-lightbox-close aria-label="Close"></button>
+      <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Work preview">
+        <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close preview">×</button>
+        <div class="lightbox-media" data-lightbox-media></div>
+        <div class="lightbox-meta">
+          <p class="lightbox-title" data-lightbox-title></p>
+          <p class="muted" data-lightbox-desc></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

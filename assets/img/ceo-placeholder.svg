@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff2d2d" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#2f6bff" stop-opacity="0.75"/>
+    </linearGradient>
+    <radialGradient id="r" cx="30%" cy="25%" r="75%">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="800" rx="160" fill="#07080a"/>
+  <rect width="800" height="800" rx="160" fill="url(#r)"/>
+  <path d="M400 420c88 0 160-72 160-160S488 100 400 100 240 172 240 260s72 160 160 160z" fill="url(#g)" opacity="0.9"/>
+  <path d="M140 720c38-138 162-240 260-240s222 102 260 240" fill="url(#g)" opacity="0.85"/>
+  <circle cx="400" cy="400" r="310" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="2"/>
+  <text x="50%" y="84%" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="30" fill="#ffffff" fill-opacity="0.70" letter-spacing="1">
+    Replace with CEO photo
+  </text>
+</svg>
+

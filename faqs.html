@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="UNCUTSTUDIOX FAQs — pricing, timelines, deliverables, and how to book." />
+    <title>FAQs — UNCUTSTUDIOX</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <script defer src="./assets/js/main.js"></script>
+    <style>
+      details {
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.03);
+        padding: 12px 14px;
+      }
+      details + details {
+        margin-top: 10px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      summary::marker {
+        color: rgba(255, 255, 255, 0.5);
+      }
+      details p {
+        margin: 10px 0 0;
+        color: rgba(255, 255, 255, 0.72);
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="UNCUTSTUDIOX home">
+          <span class="brand-mark" aria-hidden="true">UX</span>
+          <span class="brand-text">
+            <span class="brand-name">UNCUTSTUDIOX</span>
+            <span class="brand-tagline">Creative Studio</span>
+          </span>
+        </a>
+
+        <div class="header-actions">
+          <button class="icon-btn" type="button" data-theme-toggle aria-label="Toggle theme">
+            <span class="theme-label"><span class="theme-dot" aria-hidden="true"></span><span data-theme-text>Dark</span></span>
+          </button>
+
+          <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open menu" aria-expanded="false">
+            <span aria-hidden="true" class="nav-toggle-lines"></span>
+          </button>
+
+          <nav class="site-nav" data-site-nav aria-label="Primary">
+            <a class="nav-link" href="./index.html">Home</a>
+            <a class="nav-link" href="./about.html">About</a>
+            <a class="nav-link" href="./works.html">Works</a>
+            <a class="nav-link is-active" href="./faqs.html">FAQs</a>
+            <a class="nav-link" href="./contact.html">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Info</p>
+          <h1 class="h1">FAQs</h1>
+          <p class="muted maxw">Quick answers about bookings, timelines, and deliverables.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="panel">
+            <details open>
+              <summary>How do we book?</summary>
+              <p>
+                Use the Contact page to send a project message. We’ll reply with availability, a simple scope, and next
+                steps.
+              </p>
+            </details>
+
+            <details>
+              <summary>What’s the usual turnaround time?</summary>
+              <p>Most projects land in 3–10 days depending on scope. Rush options are available when scheduling allows.</p>
+            </details>
+
+            <details>
+              <summary>Do you offer packages?</summary>
+              <p>
+                Yes. We can bundle branding + content + digital for better consistency and a smoother rollout.
+              </p>
+            </details>
+
+            <details>
+              <summary>What deliverables do we receive?</summary>
+              <p>
+                You’ll receive final exports plus organized source files when included (e.g., brand kit, templates,
+                web assets).
+              </p>
+            </details>
+
+            <details>
+              <summary>Can you work with existing brand guidelines?</summary>
+              <p>Absolutely. We can extend your system while staying consistent with your brand rules.</p>
+            </details>
+
+            <div class="divider"></div>
+            <a class="btn btn-primary" href="./contact.html">Contact us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="muted">© <span data-year></span> UNCUTSTUDIOX. All rights reserved.</p>
+        <div class="footer-links">
+          <a class="muted" href="./works.html">Works</a>
+          <a class="muted" href="./about.html">About</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
